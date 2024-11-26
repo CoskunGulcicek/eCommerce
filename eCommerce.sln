@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{8CF23F0A-5C0A-4C4F-BA34-89E120838259}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Catalog", "Catalog", "{F9AA23BE-DC14-433C-A6CC-97F05173F0A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eCommerce.Catalog", "Services\Catalog\eCommerce.Catalog\eCommerce.Catalog.csproj", "{DDF1010B-A70B-4B73-A376-6A1FB815E648}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDF1010B-A70B-4B73-A376-6A1FB815E648}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DDF1010B-A70B-4B73-A376-6A1FB815E648}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DDF1010B-A70B-4B73-A376-6A1FB815E648}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DDF1010B-A70B-4B73-A376-6A1FB815E648}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F9AA23BE-DC14-433C-A6CC-97F05173F0A7} = {8CF23F0A-5C0A-4C4F-BA34-89E120838259}
+		{DDF1010B-A70B-4B73-A376-6A1FB815E648} = {F9AA23BE-DC14-433C-A6CC-97F05173F0A7}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBC72B16-CF82-4EEF-928B-819AD7576364}
+	EndGlobalSection
+EndGlobal
